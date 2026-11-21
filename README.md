@@ -13,5 +13,6 @@ Take two concentric circles whose radii make unit chords subtend the rational nu
 - `code/verify_output.json`: its output.
 - `code/rational_g.py`: the computation in the proof of Proposition 6.3 for denominators above 60. It applies Mann's theorem to the 41 partitions of the six terms, which shows that the denominator divides 15 times one of 2, 4, 6, 10, 14, 18. For the 95 pairs left above 60 it shows that some conjugate of 2cos(πg) lies outside [-2, 2], so g is irrational. Pairs with denominator at most 60 are handled exactly in `verify.py`.
 - `code/rational_g_output.json`: its output.
+- `code/count_pairs.py`: for q = 1/10, counts the unordered pairs of arcs joined by a monochromatic edge for the colorings of Remark 4.2 (k = 11 without the half-arc shift, k = 23 and k = 2 with it). Output in `code/count_pairs_output.json`.
 
 Requires Python 3, SymPy and mpmath. Run `python code/verify.py` and `python code/rational_g.py`.

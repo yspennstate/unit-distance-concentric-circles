@@ -1,0 +1,30 @@
+[
+ {
+  "k": 11,
+  "phase": "0",
+  "chord_pairs": 0,
+  "cross_pairs": 88,
+  "total": 88
+ },
+ {
+  "k": 11,
+  "phase": "1/2",
+  "chord_pairs": 0,
+  "cross_pairs": 0,
+  "total": 0
+ },
+ {
+  "k": 23,
+  "phase": "1/2",
+  "chord_pairs": 230,
+  "cross_pairs": 0,
+  "total": 230
+ },
+ {
+  "k": 2,
+  "phase": "1/2",
+  "chord_pairs": 12,
+  "cross_pairs": 40,
+  "total": 52
+ }
+]
