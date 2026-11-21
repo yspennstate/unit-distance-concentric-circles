@@ -100,26 +100,18 @@ $K_5$, so the measurable Brooks theorem of Conley, Marks and
 Tucker-Drob~\cite[Theorem~1.2]{CMT16} gives a measurable proper
 $4$-coloring in their sense. Under the hypotheses of
 Theorem~\ref{thm:main} below, every connected component of $U(q,p)$ is
-two-ended. Write $q=a/n$ in lowest terms. The turns of the points of a
-component have the form $\theta+i/n+jg/2$ with $i,j\in\Z$ and $\theta$
-fixed. Since $g$ is irrational, the point determines $j$, and each value
-of $j$ is taken by at most $n$ points. The rotation by $g$ maps each
-component to itself, since $A(x)$ and $A(x+g)$ are both joined to
-$B(x+g/2)$, and likewise on the inner circle. It raises $j$ by $2$, so it
-acts freely, with at most $2n$ orbits on a component. A connected locally
-finite graph with a free action of $\Z$ with finitely many orbits is
-quasi-isometric to $\Z$ by the \v{S}varc--Milnor lemma, and so it is
-two-ended, since the number of ends is invariant under
-quasi-isometry~\cite[Chapter~I.8]{BH99}. For such graphs Weilacher's
+two-ended (Lemma~\ref{lem:ends}). For such graphs Weilacher's
 theorem~\cite[Theorem~1.3]{Wei20} gives $\chiB\le2\chi-1$, which is $5$
 here. For Baire measurable colorings this bound holds for every locally
 finite Borel graph of finite chromatic number, by a theorem of Conley and
 Miller~\cite[Theorem~B]{CM16}. Greb\'ik and
 Rozho\v{n}~\cite{GR21} classify local labelling problems with finite
-input labels on aperiodic Borel actions of $\Z$. After each point is
-grouped with its rotations by multiples of $1/n$, a proper $3$-coloring
-of $U(q,p)$ becomes such a problem over the rotation by $g/2$ that
-exchanges the two circles. Their Theorem~5.9 gives a Borel solution
+input labels on aperiodic Borel actions of $\Z$. A proper $3$-coloring
+of $U(q,p)$ is such a problem. Group each point with its rotations by
+multiples of $1/n$ into a block of $n$ points, and let $\Z$ act on the
+blocks by the cross map $A(x)\mapsto B(x+g/2)$, $B(y)\mapsto A(y+g/2)$.
+The input label of a block is its circle, and the output labels are the
+colorings of a block. Their Theorem~5.9 gives a Borel solution
 whenever the problem is not mixing in the sense
 of~\cite[Definition~5.8]{GR21}. Whether a problem is mixing is
 decidable~\cite[Claim~5.20]{GR21}. Their classes ask for a solution for
@@ -143,14 +135,15 @@ finitely many half-open arcs.
 \end{theorem}
 
 With $\chi=3$, the bounds above are $4$ for $\chiM$ and $5$ for $\chiB$.
-The coloring of Theorem~\ref{thm:main} is explicit, \eqref{eq:color}
-below. The coloring comes from a proper
-$3$-coloring of the finite graph $T_n$ on the vertices $A_j,B_j$
+The coloring of Theorem~\ref{thm:main}, written out in \eqref{eq:color}
+below, comes from a proper $3$-coloring of the finite graph $T_n$ of
+Section~\ref{sec:palette}, on the vertices $A_j,B_j$
 ($j\in\Z/n\Z$) with edges $A_jA_{j+1}$, $B_jB_{j+2}$, $A_jB_j$ and
 $A_jB_{j+1}$. This is Wilson's rose window graph $R_n(1,2)$~\cite{Wil08}
 with its indices reversed, and it is $3$-colorable for every $n\ge4$
 except $n=5$ (Lemma~\ref{lem:palette}). Both circles are cut into
-$L=nk$ equal arcs, with $k\equiv a^{-1}\pmod n$ chosen so that
+$L=nk$ equal arcs, with $k\equiv a^{-1}\pmod n$ chosen in
+Section~\ref{sec:proof} so that
 \[
 Lq\equiv1\pmod n,\qquad Lp\equiv\pm2\pmod n,\qquad
 \frac{Lg}{2}=vn+\varepsilon\quad(v\in\Z,\ |\varepsilon|<\tfrac12).
@@ -219,12 +212,9 @@ standard~\cite[Chapter~2]{Was97}. For the pairs with $3\nmid n$, among
 them $q=1/10$ and infinitely many pairs of Theorem~\ref{thm:family},
 neither a sector coloring
 nor the general bounds of~\cite{CMT16} and~\cite{Wei20} give the value
-$3$ for $\chiM$ and $\chiB$. The theorem of Greb\'ik and
-Rozho\v{n}~\cite[Theorem~5.9]{GR21} gives a Borel proper $3$-coloring
-for these pairs once the coloring problem is shown not to be mixing, and
-with the lower bound from a $5$-cycle this gives $\chiM=\chiB=3$.
+$3$ for $\chiM$ and $\chiB$.
 
-Section~\ref{sec:model} computes the cross angle $g$ and the range of
+Section~\ref{sec:model} computes the number $g$ and the range of
 compatible pairs (Lemma~\ref{lem:compat}). Section~\ref{sec:palette}
 gives a proper $3$-coloring of $T_n$ for $n\ge4$, $n\ne5$
 (Lemma~\ref{lem:palette}), and Section~\ref{sec:proof} pulls it back to
@@ -300,6 +290,25 @@ $|f(\xi)|\le2$, which is $\xi\le \xi_0$.
 When $g$ is irrational we have $0<g<1$, and the two cross neighbours of
 a point are distinct. Each vertex then has degree $4$, or degree $3$ on
 the inner circle when $p=1/2$.
+
+\begin{lemma}\label{lem:ends}
+Under the hypotheses of Theorem~\ref{thm:main}, every connected
+component of $U(q,p)$ is two-ended.
+\end{lemma}
+
+\begin{proof}
+Write $q=a/n$ in lowest terms. The turns of the points of a component
+have the form $\theta+i/n+jg/2$ with $i,j\in\Z$ and $\theta$ fixed.
+Since $g$ is irrational, the point determines $j$, and each value of $j$
+is taken by at most $n$ points. The rotation by $g$ maps each component
+to itself, since $A(x)$ and $A(x+g)$ are both joined to $B(x+g/2)$, and
+likewise on the inner circle. It raises $j$ by $2$, so it acts freely,
+with at most $2n$ orbits on a component. A connected locally finite
+graph with a free action of $\Z$ with finitely many orbits is
+quasi-isometric to $\Z$ by the \v{S}varc--Milnor lemma, and so it is
+two-ended, since the number of ends is invariant under
+quasi-isometry~\cite[Chapter~I.8]{BH99}.
+\end{proof}
 
 \section{A three-coloring of the rose window graph}\label{sec:palette}
 
@@ -656,7 +665,8 @@ Jones~\cite{CJ76}.
 \section{Computations}\label{sec:comp}
 
 The following computations use exact rational arithmetic, SymPy for
-algebraic numbers and mpmath at $60$ digits; the code is in the
+algebraic numbers and mpmath at $60$ digits ($50$ digits in item~3);
+the code is in the
 repository named under Data and code availability.
 \begin{enumerate}
 \item There are $367$ pairs $q=a/n<1/3$ with $n\le60$ and
@@ -733,7 +743,13 @@ graph were studied by Alm and Manske~\cite{AM14}, and the sector
 colorings of Proposition~\ref{prop:common} are of the kind used by
 Chybowska-Sok\'o\l, Junosza-Szaniawski and W\k{e}sek~\cite{CJW22}. The
 facts on cyclotomic units behind Theorem~\ref{thm:family} are from
-Washington's book~\cite{Was97}.
+Washington's book~\cite{Was97}. The Borel and measurable chromatic
+numbers are due to Kechris, Solecki and Todorcevic~\cite{KST99}. The
+measurable Brooks bound is due to Conley, Marks and
+Tucker-Drob~\cite{CMT16}. The bound $2\chi-1$ is due, for two-ended
+graphs, to Weilacher~\cite{Wei20} and for Baire measurable colorings to Conley and
+Miller~\cite{CM16}, and the Borel solution of problems that are not
+mixing to Greb\'ik and Rozho\v{n}~\cite{GR21}.
 The author directed the work and is
 responsible for the content of the paper and for decisions concerning its
 dissemination.
