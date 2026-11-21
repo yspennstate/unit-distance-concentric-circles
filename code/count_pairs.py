@@ -1,5 +1,5 @@
 """Counts, for q = 1/10 and p = 1/5, the unordered pairs of arcs that are joined by an
-edge of U(q, p) and get the same color under the coloring (1.2) with given k and phase.
+edge of U(q, p) and get the same color under the coloring (4.2) with given k and phase.
 
 Outer arcs are [j, j + 1)/L and inner arcs [i - phase, i + 1 - phase)/L with L = 10k.
 Chords join x and x + q on the outer circle and y and y + p on the inner one; cross
@@ -11,7 +11,7 @@ from fractions import Fraction as F
 
 import mpmath as mp
 
-mp.mp.dps = 40
+mp.mp.dps = 60
 
 
 def palette(n):
