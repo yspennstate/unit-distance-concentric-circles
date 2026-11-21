@@ -1,0 +1,66 @@
+[
+ {
+  "n": 4,
+  "colourings_A": 18,
+  "colourings_B": 36,
+  "live_A": 18,
+  "live_B": 36,
+  "flexible_from_length": 5
+ },
+ {
+  "n": 5,
+  "colourings_A": 30,
+  "colourings_B": 30,
+  "live_A": 30,
+  "live_B": 30,
+  "flexible_from_length": 4
+ },
+ {
+  "n": 6,
+  "colourings_A": 66,
+  "colourings_B": 36,
+  "live_A": 24,
+  "live_B": 36,
+  "flexible_from_length": 5
+ },
+ {
+  "n": 7,
+  "colourings_A": 126,
+  "colourings_B": 126,
+  "live_A": 126,
+  "live_B": 126,
+  "flexible_from_length": 7
+ },
+ {
+  "n": 8,
+  "colourings_A": 258,
+  "colourings_B": 324,
+  "live_A": 258,
+  "live_B": 324,
+  "flexible_from_length": 6
+ },
+ {
+  "n": 9,
+  "colourings_A": 510,
+  "colourings_B": 510,
+  "live_A": 510,
+  "live_B": 510,
+  "flexible_from_length": null
+ },
+ {
+  "n": 10,
+  "colourings_A": 1026,
+  "colourings_B": 900,
+  "live_A": 840,
+  "live_B": 900,
+  "flexible_from_length": 6
+ },
+ {
+  "n": 11,
+  "colourings_A": 2046,
+  "colourings_B": 2046,
+  "live_A": 2046,
+  "live_B": 2046,
+  "flexible_from_length": 7
+ }
+]
