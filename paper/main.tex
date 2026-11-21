@@ -42,8 +42,8 @@ constant on finitely many arcs and comes from a $3$-coloring
 of one of Wilson's rose window graphs. Under the same hypotheses, the
 coloring $x\mapsto\lfloor3mx\rfloor\bmod3$ of the turn $x$ on both
 circles is proper for some $m$ exactly when $3$ divides the denominator
-of $q$. The angle $g$ is irrational for every compatible pair with
-$p\equiv\pm2q$ except
+of $q$. The angle $g$ is irrational for every pair with
+$p\equiv\pm2q$ for which a unit segment joins the two circles, except
 $q=1/5,1/7,2/7,1/9,2/9,1/12$, so the result holds for all other
 pairs.
 \end{abstract}
@@ -81,10 +81,10 @@ is $\pm\pi g$, where $g\in[0,1]$ is defined by
 r^2+s^2-2rs\cos(\pi g)=1.
 \end{equation}
 We call the pair \emph{compatible} when this equation has a solution.
-Measuring angles in turns, a point at turn $x$ on the outer circle is
-adjacent to $x\pm q$ on the same circle and to $x\pm g/2$ on the inner
-circle, and a point at turn $y$ on the inner circle is adjacent to
-$y\pm p$ on the inner circle. When $q$ and $p$ are rational and $g$ is
+Measuring angles in turns, write $A(x)$ for the point at turn $x$ on
+the outer circle and $B(y)$ for the point at turn $y$ on the inner
+circle. Then $A(x)$ is adjacent to $A(x\pm q)$ and to $B(x\pm g/2)$, and
+$B(y)$ is adjacent to $B(y\pm p)$. When $q$ and $p$ are rational and $g$ is
 irrational, the rotations by $q$ and by $p$ have finite order and the
 cross edges carry an irrational rotation.
 
@@ -100,7 +100,7 @@ $K_5$, so the measurable Brooks theorem of Conley, Marks and
 Tucker-Drob~\cite[Theorem~1.2]{CMT16} gives a measurable proper
 $4$-coloring in their sense. Under the hypotheses of
 Theorem~\ref{thm:main} below, every connected component of $U(q,p)$ is
-two-ended. Write $q=a/n$ in lowest terms; this notation is kept throughout the paper. The turns of the points of a
+two-ended. Write $q=a/n$ in lowest terms. The turns of the points of a
 component have the form $\theta+i/n+jg/2$ with $i,j\in\Z$ and $\theta$
 fixed. Since $g$ is irrational, the point determines $j$, and each value
 of $j$ is taken by at most $n$ points. The rotation by $g$ maps each
@@ -121,10 +121,16 @@ grouped with its rotations by multiples of $1/n$, a proper $3$-coloring
 of $U(q,p)$ becomes such a problem over the rotation by $g/2$ that
 exchanges the two circles. Their Theorem~5.9 gives a Borel solution
 whenever the problem is not mixing in the sense
-of~\cite[Definition~5.8]{GR21}. We do not decide whether this problem is
-mixing. Theorem~\ref{thm:main} below gives $\chiM=\chiB=3$ either way,
-by a coloring that is constant on finitely many arcs and given by the
-same construction for every $n$.
+of~\cite[Definition~5.8]{GR21}. Whether a problem is mixing is
+decidable~\cite[Claim~5.20]{GR21}. Their classes ask for a solution for
+every aperiodic Borel automorphism, every probability measure and every
+input labelling~\cite[Definitions~4.5 and~4.6]{GR21}, and a mixing
+problem has no measurable solution for some such
+choice~\cite[Section~5.4]{GR21}, which need
+not be the rotation considered here.
+Theorem~\ref{thm:main} below gives $\chiM=\chiB=3$ by one coloring that
+is constant on finitely many arcs and given by the same construction for
+every $n$, which a computation for a fixed $n$ does not provide.
 
 \begin{theorem}\label{thm:main}
 Let $0<q<p\le1/2$ be rational with $p\equiv\pm2q\pmod1$, suppose the
@@ -216,9 +222,7 @@ nor the general bounds of~\cite{CMT16} and~\cite{Wei20} give the value
 $3$ for $\chiM$ and $\chiB$. The theorem of Greb\'ik and
 Rozho\v{n}~\cite[Theorem~5.9]{GR21} gives a Borel proper $3$-coloring
 for these pairs once the coloring problem is shown not to be mixing, and
-with the lower bound from a $5$-cycle this gives $\chiM=\chiB=3$. We do
-not check the mixing condition directly; Theorem~\ref{thm:main} gives
-an explicit coloring.
+with the lower bound from a $5$-cycle this gives $\chiM=\chiB=3$.
 
 Section~\ref{sec:model} computes the cross angle $g$ and the range of
 compatible pairs (Lemma~\ref{lem:compat}). Section~\ref{sec:palette}
@@ -370,7 +374,9 @@ Lemma~\ref{lem:palette}.
 $k_0a\equiv1\pmod n$. Since $ng/2$ is irrational, the numbers $kg/2$
 with $k\ge1$ and $k\equiv k_0\pmod n$ are dense modulo $1$ (the forward
 orbit of an irrational rotation is dense). So there is such a $k$ with
-$\|kg/2\|<1/(2n)$. Put $L=nk$. Then
+$\|kg/2\|<1/(2n)$. Call $k$ \emph{admissible} if $k\ge1$,
+$ka\equiv1\pmod n$ and $\|kg/2\|<1/(2n)$, and let $k$ be admissible.
+Put $L=nk$. Then
 \begin{equation}\label{eq:L}
 Lq=ka\equiv1\pmod n,\qquad Lp\equiv\pm2\pmod n,\qquad
 \frac{Lg}{2}=vn+\varepsilon\ \text{ with } v\in\Z,\ |\varepsilon|<\tfrac12.
@@ -574,7 +580,7 @@ family of Theorem~\ref{thm:family}, so $g$ is irrational, and $3\nmid10$
 rules out every sector coloring by Proposition~\ref{prop:common}.
 \end{proof}
 
-The six exceptions found for $n\le60$ are the only ones.
+The six exceptions with $n\le60$ are the only ones.
 
 \begin{proposition}\label{prop:rational}
 Let $q=a/n$ in lowest terms with $q_0\le q<1/3$, and let $p$ be the
@@ -662,8 +668,7 @@ $[-2,2]$ is $2\cos$ of a rational multiple of $\pi$. The number $g$ is
 rational for exactly six pairs, $q=1/5,1/7,2/7,1/9,2/9,1/12$, with
 $g=1/2,1/3,2/3,2/9,5/9,1/12$. Of the $284$ compatible pairs, $52$ lie in
 the family of Theorem~\ref{thm:family}.
-\item For each of the remaining $278$ pairs, the least $k$ allowed in
-Section~\ref{sec:proof} is computed. The largest value of $L=nk$ is
+\item For each of the remaining $278$ pairs, the least admissible $k$ is computed. The largest value of $L=nk$ is
 $2{,}445{,}927$, and for $q=1/10$ the least $k$ is $11$. For $q=1/10$
 the two colorings of Remark~\ref{rem:hyp}, the one without the shift by
 half an arc and the one with $k=2$, join $88$ and $64$ pairs of arcs,
@@ -676,7 +681,7 @@ partitions. For the $95$ compatible pairs with $n>60$ dividing one of
 $30,60,90,150,210,270$, all conjugates $\kappa_b$ are evaluated at $50$
 digits, and in every case the largest has absolute value greater than
 $5.04$. No $a/n$ with one of these denominators lies within $10^{-4}$
-of $q_0$, so compatibility is decided correctly at this precision.
+of $q_0$, so the sign of $h(\xi)$ is determined at this precision.
 \end{enumerate}
 
 \section{Questions}\label{sec:questions}
@@ -685,8 +690,7 @@ of $q_0$, so compatibility is decided correctly at this precision.
 replaced by another one. Which rational compatible pairs with $g$
 irrational have Borel chromatic number $3$?
 
-\emph{Question 2.} Bound the least $k$ allowed in
-Section~\ref{sec:proof}, and hence the number of arcs, in terms of $n$
+\emph{Question 2.} Bound the least admissible $k$, and hence the number of arcs, in terms of $n$
 and $g$.
 
 \section*{Acknowledgments and funding}
