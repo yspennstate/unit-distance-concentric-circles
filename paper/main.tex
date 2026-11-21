@@ -100,8 +100,7 @@ Tucker-Drob~\cite[Theorem~1.2]{CMT16} gives a measurable proper
 $4$-coloring in their sense. Under the hypotheses of
 Theorem~\ref{thm:main} below, every connected component of $U(q,p)$ is
 two-ended (Lemma~\ref{lem:ends}). For such graphs Weilacher's
-theorem~\cite{Wei20} gives $\chiB\le2\chi-1$, which is $5$
-here. Greb\'ik and
+theorem~\cite{Wei20} gives $\chiB\le2\chi-1$. Greb\'ik and
 Rozho\v{n}~\cite{GR21} classify local labelling problems with finite
 input labels on aperiodic Borel actions of $\Z$. A proper $3$-coloring
 of $U(q,p)$ is such a problem. Group each point with its rotations by
@@ -115,21 +114,36 @@ inside it, which depend only on its label. Two consecutive blocks
 on different circles must be colored properly on the edges between
 them, which depend only on the label of the first. Two consecutive
 blocks on the same circle do not occur in $U(q,p)$ and carry no
-constraint. Their Theorem~5.9 gives a Borel solution
-whenever the problem is not mixing in the sense
-of~\cite[Definition~5.8]{GR21}. Whether a problem is mixing is
-decidable~\cite[Claim~5.20]{GR21}. Their classes ask for a solution for
-every aperiodic Borel automorphism, every probability measure and every
-input labelling~\cite[Definitions~4.5 and~4.6]{GR21}, and a mixing
-problem has no measurable solution for some such
-choice~\cite[Section~5.4]{GR21}, which need
-not be the rotation considered here.
-For each $n$ for which the problem is not mixing,
-\cite[Theorem~5.9]{GR21} gives $\chiB\le3$.
-Theorem~\ref{thm:main} below gives $\chiM=\chiB=3$ by an explicit coloring
-that is constant on finitely many arcs of each circle, is given by one
-formula for every $n$, and does not depend on whether the problem is
-mixing.
+constraint. Their Theorem~5.9 gives a Borel solution whenever the
+problem is not mixing~\cite[Definition~5.8]{GR21}. Roughly, a problem is
+mixing when finite words of input labels permute classes of output
+labels of a block and the group of these permutations has no common
+fixed point. A mixing problem has no measurable solution for some
+aperiodic Borel automorphism, probability measure and input
+labelling~\cite[Section~5.4]{GR21}, and whether a problem is mixing is
+decidable~\cite[Claim~5.20]{GR21}.
+
+For $U(q,p)$ itself a direct condition can be checked. Call a coloring of
+a block \emph{live} if it is the restriction of a proper coloring of a
+bi-infinite chain of blocks. Call the chains \emph{flexible} if there is
+$K$ such that, for every $k\ge K$ and every choice of input labels, each
+live coloring of a block extends to each live coloring of the block $k$
+steps further on. If the chains are flexible, then $\chiB(U(q,p))\le3$.
+Indeed, as in the proof of~\cite[Theorem~5.9]{GR21}, a Borel maximal
+independent set in a power of the graph of the $\Z$-action cuts every
+orbit into intervals of lengths between $K$ and $2K$. The blocks at the
+cuts receive a fixed live coloring, and each interval is filled by the
+first extension in a fixed order of its finitely many colorings.
+Rotating the indices of a block commutes with every edge relation, so it
+suffices to test the word whose labels all give the same shift. A
+computation over the proper $3$-colorings of the blocks
+(\texttt{flexibility.py}, see Data and code availability) shows that the
+chains are flexible, with $K\le7$, for $4\le n\le11$ and $n\ne9$; for
+$n=9$ the relation is not full at length $30$. So for $n\le11$ with
+$3\nmid n$, among them $q=1/10$, the bound $\chiB\le3$ also follows from
+this argument. Theorem~\ref{thm:main} gives $\chiM=\chiB=3$ for every
+$n$, with an explicit coloring that is given by one formula for every
+$n$ and is constant on finitely many arcs of each circle.
 
 \begin{theorem}\label{thm:main}
 Let $0<q<p\le1/2$ be rational with $p\equiv\pm2q\pmod1$, suppose the
@@ -216,12 +230,10 @@ circles. So sector
 colorings miss, for example, $q=1/10$, and Theorem~\ref{thm:family}
 gives infinitely many pairs that they miss.
 
-For the pairs with $3\nmid n$, among
-them $q=1/10$ and infinitely many pairs of Theorem~\ref{thm:family},
-neither a sector coloring
-nor the general bounds of~\cite{CMT16} and~\cite{Wei20} give the value
-$3$ for $\chiM$ and $\chiB$, and~\cite[Theorem~5.9]{GR21} gives
-$\chiB\le3$ only for those $n$ for which the problem is not mixing.
+For the pairs with $3\nmid n$, among them $q=1/10$ and infinitely many
+pairs of Theorem~\ref{thm:family}, neither a sector coloring nor the
+bounds of~\cite{CMT16} and~\cite{Wei20} give the value $3$; for
+$n\le11$ the flexibility argument above does.
 
 Section~\ref{sec:model} computes the number $g$ and the range of
 compatible pairs (Lemma~\ref{lem:compat}). Section~\ref{sec:palette}
@@ -766,12 +778,14 @@ dissemination.
 
 \section*{Data and code availability}
 
-The scripts \texttt{verify.py} (Section~\ref{sec:comp}),
-\texttt{count\_pairs.py} (the counts of monochromatic pairs of arcs in
-Section~\ref{sec:comp}) and \texttt{rational\_g.py} (the lattice bound and
-the conjugate test in the proof of Proposition~\ref{prop:rational}) and
+The script \texttt{verify.py} carries out the computations of
+Section~\ref{sec:comp}, and \texttt{count\_pairs.py} counts the
+monochromatic pairs of arcs there. The script \texttt{rational\_g.py}
+gives the lattice bound and the conjugate test in the proof of
+Proposition~\ref{prop:rational}, and \texttt{flexibility.py} checks the
+flexibility of the chains of blocks in the introduction. The scripts and
 their outputs are available at
-\url{https://github.com/yspennstate/unit-distance-concentric-circles/tree/18e041985233f07de74945b5266a03beac4913a5}.
+\url{https://github.com/yspennstate/unit-distance-concentric-circles/tree/93202ef0996ddee016ff5c53209fca26b11a37a5}.
 
 \begin{thebibliography}{99}
 
