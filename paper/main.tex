@@ -141,7 +141,8 @@ and $U(q,p)$ has a proper $3$-coloring that is constant on each of
 finitely many half-open arcs.
 \end{theorem}
 
-With $\chi=3$, the bounds above are $4$ for $\chiM$ and $5$ for $\chiB$.
+With $\chi=3$, the bounds above are $4$ for a measurable coloring that is
+proper off a null set, and $5$ for $\chiB$ and hence for $\chiM$.
 The coloring of Theorem~\ref{thm:main}, written out in \eqref{eq:color}
 below, comes from a proper $3$-coloring of the finite graph $T_n$ of
 Section~\ref{sec:palette}, on the vertices $A_j,B_j$
@@ -309,7 +310,8 @@ component of $U(q,p)$ is two-ended.
 Write $q=a/n$ in lowest terms. The turns of the points of a component
 have the form $\theta+i/n+jg/2$ with $i,j\in\Z$ and $\theta$ fixed.
 Since $g$ is irrational, the point determines $j$, and each value of $j$
-is taken by at most $2n$ points, $n$ on each circle. The rotation by $g$
+is taken by at most $n$ points, all on one circle, since a cross edge
+changes $j$ by $1$ and a chord leaves it fixed. The rotation by $g$
 maps each component to itself, since $A(x)$ and $A(x+g)$ are both joined
 to $B(x+g/2)$, and likewise on the inner circle. It raises $j$ by $2$, so
 it acts freely, with at most $4n$ orbits on a component. A connected locally finite
@@ -457,8 +459,10 @@ satisfies $ka\equiv1\pmod n$ and $\|kg/2\|\le1/(2n)$, since
 of $g$ serves only to exclude $n=5$ and to provide such a $k$. The shift by
 half an arc on the inner circle is needed in \eqref{eq:color}: for
 $q=1/10$, $k=11$, using $\lfloor Lx\rfloor$ on both circles produces
-monochromatic cross edges, and $k=2$ (which violates $ka\equiv1$) with
-the shift kept produces monochromatic edges. Section~\ref{sec:comp} gives the
+monochromatic cross edges. The congruence is needed as well: $k=23$
+satisfies $\|kg/2\|\le1/(2n)$ but not $ka\equiv1\pmod{10}$, and with the
+shift kept it produces monochromatic chords and no monochromatic cross
+edge. Section~\ref{sec:comp} gives the
 numbers of monochromatic pairs of arcs.
 \end{remark}
 
@@ -687,8 +691,9 @@ the family of Theorem~\ref{thm:family}.
 \item For each of the remaining $278$ pairs, the least admissible $k$ is computed. The largest value of $L=nk$ is
 $2{,}445{,}927$, and for $q=1/10$ the least $k$ is $11$. For $q=1/10$
 the two colorings of Remark~\ref{rem:hyp}, the one without the shift by
-half an arc and the one with $k=2$, join $88$ and $64$ pairs of arcs,
-respectively, by edges whose ends have the same color.
+half an arc and the one with $k=23$, join $88$ and $230$ pairs of arcs,
+respectively, by edges whose ends have the same color. The $88$ pairs are
+all joined by cross edges, and the $230$ all by chords.
 \item For each of the $41$ partitions in the proof of
 Proposition~\ref{prop:rational}, the least $\nu>0$ with $(\nu,0)\in\Lambda$
 is computed from the $2\times2$ minors of the spanning vectors. The values
@@ -761,10 +766,12 @@ dissemination.
 
 \section*{Data and code availability}
 
-The scripts \texttt{verify.py} (Section~\ref{sec:comp}) and
-\texttt{rational\_g.py} (the lattice bound and the conjugate test in the
-proof of Proposition~\ref{prop:rational}) and their outputs are available at
-\url{https://github.com/yspennstate/unit-distance-concentric-circles/tree/5a3fbb84e2844f28544635fde522f703d3cde7ec}.
+The scripts \texttt{verify.py} (Section~\ref{sec:comp}),
+\texttt{count\_pairs.py} (the counts of monochromatic pairs of arcs in
+Section~\ref{sec:comp}) and \texttt{rational\_g.py} (the lattice bound and
+the conjugate test in the proof of Proposition~\ref{prop:rational}) and
+their outputs are available at
+\url{https://github.com/yspennstate/unit-distance-concentric-circles/tree/35789d0d052102e3915f2f53b79548d6d09a63bf}.
 
 \begin{thebibliography}{99}
 
