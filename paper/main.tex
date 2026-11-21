@@ -65,8 +65,7 @@ circle that joins each point to its image under an irrational rotation.
 It is a union of bi-infinite paths, so it has chromatic number $2$, but
 it has no measurable proper $2$-coloring.
 
-We study a simple planar instance in which irrational rotation
-appears naturally. For $0<t\le 1/2$ put $R(t)=1/(2\sin\pi t)$, so that a
+We consider a planar example built from two circles. For $0<t\le 1/2$ put $R(t)=1/(2\sin\pi t)$, so that a
 unit chord of the circle of radius $R(t)$ subtends the angle $2\pi t$.
 Given $0<q<p\le1/2$ let
 \[
@@ -112,11 +111,11 @@ List the points of a block by increasing turn in $[0,1)$. The input
 label of a block is its circle together with the place, in this list
 for the next block, of the image of its first point, which takes one of
 $n$ values; the output labels are the colorings of a block. A block must be colored properly on the edges
-inside it, which depend only on its label, and two consecutive blocks
+inside it, which depend only on its label. Two consecutive blocks
 on different circles must be colored properly on the edges between
-them, which depend only on the label of the first; two consecutive
-blocks on the same circle, which do not occur in
-$U(q,p)$, carry no constraint. Their Theorem~5.9 gives a Borel solution
+them, which depend only on the label of the first. Two consecutive
+blocks on the same circle do not occur in $U(q,p)$ and carry no
+constraint. Their Theorem~5.9 gives a Borel solution
 whenever the problem is not mixing in the sense
 of~\cite[Definition~5.8]{GR21}. Whether a problem is mixing is
 decidable~\cite[Claim~5.20]{GR21}. Their classes ask for a solution for
@@ -147,8 +146,8 @@ The coloring of Theorem~\ref{thm:main}, written out in \eqref{eq:color}
 below, comes from a proper $3$-coloring of the finite graph $T_n$ of
 Section~\ref{sec:palette}, on the vertices $A_j,B_j$
 ($j\in\Z/n\Z$) with edges $A_jA_{j+1}$, $B_jB_{j+2}$, $A_jB_j$ and
-$A_jB_{j+1}$. This is Wilson's rose window graph $R_n(1,2)$~\cite{Wil08}
-with its indices reversed, and it is $3$-colorable for every $n\ge4$
+$A_jB_{j+1}$. For $n\ge5$ this is Wilson's rose window graph
+$R_n(1,2)$~\cite{Wil08} with its indices reversed. It is $3$-colorable for every $n\ge4$
 except $n=5$ (Lemma~\ref{lem:palette}). Both circles are cut into
 $L=nk$ equal arcs, with $k\equiv a^{-1}\pmod n$ chosen in
 Section~\ref{sec:proof} so that
@@ -216,12 +215,12 @@ circles. So sector
 colorings miss, for example, $q=1/10$, and Theorem~\ref{thm:family}
 gives infinitely many pairs that they miss.
 
-The facts about cyclotomic units used in Section~\ref{sec:family} are
-standard~\cite[Chapter~2]{Was97}. For the pairs with $3\nmid n$, among
+For the pairs with $3\nmid n$, among
 them $q=1/10$ and infinitely many pairs of Theorem~\ref{thm:family},
 neither a sector coloring
 nor the general bounds of~\cite{CMT16} and~\cite{Wei20} give the value
-$3$ for $\chiM$ and $\chiB$.
+$3$ for $\chiM$ and $\chiB$, and~\cite[Theorem~5.9]{GR21} gives
+$\chiB\le3$ only for those $n$ for which the problem is not mixing.
 
 Section~\ref{sec:model} computes the number $g$ and the range of
 compatible pairs (Lemma~\ref{lem:compat}). Section~\ref{sec:palette}
@@ -236,8 +235,8 @@ proves with Mann's theorem on vanishing sums of roots of
 unity~\cite{Man65} that $g$ is rational for exactly six pairs
 (Proposition~\ref{prop:rational}).
 Section~\ref{sec:comp} lists the rational values of $g$ for $n\le60$
-and, for the other pairs, the least $k\ge1$ with $ka\equiv1\pmod n$ and
-$\|kg/2\|<1/(2n)$, and
+and, for the other pairs, the least $k\ge1$ for which the three
+conditions displayed after Theorem~\ref{thm:main} hold, and
 Section~\ref{sec:questions} asks what happens when $p\not\equiv\pm2q$
 and how large $k$ must be.
 
@@ -310,10 +309,10 @@ component of $U(q,p)$ is two-ended.
 Write $q=a/n$ in lowest terms. The turns of the points of a component
 have the form $\theta+i/n+jg/2$ with $i,j\in\Z$ and $\theta$ fixed.
 Since $g$ is irrational, the point determines $j$, and each value of $j$
-is taken by at most $n$ points. The rotation by $g$ maps each component
-to itself, since $A(x)$ and $A(x+g)$ are both joined to $B(x+g/2)$, and
-likewise on the inner circle. It raises $j$ by $2$, so it acts freely,
-with at most $2n$ orbits on a component. A connected locally finite
+is taken by at most $2n$ points, $n$ on each circle. The rotation by $g$
+maps each component to itself, since $A(x)$ and $A(x+g)$ are both joined
+to $B(x+g/2)$, and likewise on the inner circle. It raises $j$ by $2$, so
+it acts freely, with at most $4n$ orbits on a component. A connected locally finite
 graph with a free action of $\Z$ with finitely many orbits is
 quasi-isometric to $\Z$ by the \v{S}varc--Milnor lemma, and so it is
 two-ended, since the number of ends is invariant under
@@ -330,8 +329,9 @@ A_jA_{j+1},\qquad B_jB_{j+2},\qquad A_jB_j,\qquad A_jB_{j+1},
 parallel edges being identified (for $n=4$ the edges $B_jB_{j+2}$ and
 $B_{j+2}B_j$ coincide). In Wilson's notation~\cite{Wil08} the rose
 window graph $R_n(u,w)$ has rim edges $A_iA_{i+1}$, spokes $A_iB_i$
-and $A_{i+u}B_i$, and hub edges $B_iB_{i+w}$; the substitution
-$j\mapsto-j$ carries $T_n$ to $R_n(1,2)$. Colors are elements of
+and $A_{i+u}B_i$, and hub edges $B_iB_{i+w}$. For $n\ge5$ the substitution
+$j\mapsto-j$ carries $T_n$ to $R_n(1,2)$; for $n=4$ it carries $T_4$ to
+the same construction with the doubled hub edges identified. Colors are elements of
 $\Z/3\Z$.
 
 \begin{lemma}\label{lem:palette}
